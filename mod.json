@@ -1,0 +1,29 @@
+{
+  "geode": "6.2.0",
+  "gd": {
+    "android": "2.2091"
+  },
+  "id": "spawnshade.glowbomb",
+  "name": "GlowBomb",
+  "version": "v1.0.0",
+  "developer": "Spawnshade",
+  "description": "Select objects in the editor and BOOM: generate up to 50,000 glow objects.",
+  "settings": {
+    "object-count": {
+      "type": "int",
+      "name": "Glow Objects",
+      "description": "Number of glow objects created by BOOM.",
+      "default": 50000,
+      "min": 1000,
+      "max": 50000
+    },
+    "batch-size": {
+      "type": "int",
+      "name": "Objects Per Frame",
+      "description": "Lower this if your device struggles during generation.",
+      "default": 250,
+      "min": 25,
+      "max": 1000
+    }
+  }
+}
